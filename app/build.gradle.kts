@@ -58,6 +58,9 @@ dependencies {
     implementation(libs.room.ktx)
     ksp(libs.room.compiler)
 
+    // Workaround for Room + SQLite on Windows/KSP
+    implementation("org.xerial:sqlite-jdbc:3.45.1.0")
+
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
